@@ -1,0 +1,1 @@
+https://www.youtube.com/watch?v=q5J3rtAGGNU (Docker compose mysql)
