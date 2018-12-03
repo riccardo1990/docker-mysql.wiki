@@ -1,6 +1,5 @@
 COMANDI DOCKER
 
-- docker images --> Lista immagini docker
 	- docker image ls --> lista immagini docker
 	- docker container ls (docker ps) --> lista container in stato run
 	- docker docker ps -a --> lista container in tutti gli stati
