@@ -1,6 +1,7 @@
 COMANDI DOCKER
 
-	- docker images ls --> lista immagini docker
+        - docker images --> Lista immagini docker
+	- docker image ls --> lista immagini docker
 	- docker container ls (docker ps) --> lista container in stato run
 	- docker ps -a --> lista container in tutti gli stati
 	- docker container stop [CONTAINER ID] --> stoppa container
